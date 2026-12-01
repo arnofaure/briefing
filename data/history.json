@@ -1,46 +1,6 @@
 {
   "seen": [
     {
-      "headline": "Cracks Emerge in the AI Spending Boom as Alphabet's Cash Flow Turns Negative",
-      "source_url": "https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "Anthropic Expected to Carry a Junk Credit Rating Into Its IPO, Blackstone Warns",
-      "source_url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "'Clayface' Opens at No. 1 for Halloween as A24's 'You Can See Everything' Keeps Outrunning It",
-      "source_url": "https://deadline.com/2026/10/box-office-you-can-see-everything-clayface-halloween-1237209579/",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "Meta's Revised Business Terms Still Permit Broad Scraping of Linked Websites, Legal Experts Warn",
-      "source_url": "https://www.niemanlab.org/2026/10/metas-new-commercial-terms-will-allow-the-scraping-of-news-sites-legal-experts-say/",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "APA Survey Finds Americans Now Treat Chronic Stress as Simply Unavoidable",
-      "source_url": "https://www.news-medical.net/news/20261022/New-survey-reveals-how-chronic-stress-impacts-US-adults.aspx",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "Binance Reports Apparent $6.3 Billion Hack, Blockchain Investigators Point to North Korea",
-      "source_url": "https://www.npr.org/2026/10/30/g-s1-150902/blockchain-intelligence-firms-link-north-korea-to-6-3b-hack-on-binance",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "The RealReal's Strong Quarter Signals a Deeper Shift Toward Buying Luxury Secondhand",
-      "source_url": "https://wwd.com/business-news/",
-      "date": "2026-10-31"
-    },
-    {
-      "headline": "Aristotle's Eudaimonia",
-      "source_url": "https://plato.stanford.edu/entries/aristotle-ethics/",
-      "date": "2026-10-31"
-    },
-    {
       "headline": "Google, OpenAI, Anthropic and Microsoft Back a Unified AI-Crawling Opt-Out Standard",
       "source_url": "https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard/",
       "date": "2026-11-01"
@@ -1249,6 +1209,51 @@
       "headline": "Bergson's Élan Vital",
       "source_url": "https://plato.stanford.edu/entries/bergson/",
       "date": "2026-11-30"
+    },
+    {
+      "headline": "Anthropic Delays Its Next Model to January, Pushing for Binding Limits on Frontier AI",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Anthropic Says an Internal Claude Model Found a Theoretical Weakness in Post-Quantum Encryption",
+      "source_url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Netflix Hires Former Warner Bros. Film Chiefs Mike De Luca and Pam Abdy to Launch a New Label",
+      "source_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Trump Says He's Drafting Legislation to Bring Film and TV Production Back to the US",
+      "source_url": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "EU Forces Meta to Make Reporting Illegal Content on Facebook and Instagram Faster",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Survey Finds Most UK Adults Would Rather Quit Social Media Than Hand Over Government ID",
+      "source_url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Puig to Buy 75 Percent of Parfums de Marly and Initio Owner Artessence for 1.2 Billion Euros",
+      "source_url": "https://wwd.com/beauty-industry-news/fragrance/puig-acquire-75-percent-parfums-de-marly-initio-1-2-billion-1239467775/",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Large Nordic Study Finds ADHD Medication in Pregnancy Not Linked to Child Neurodevelopmental Risk",
+      "source_url": "https://www.sydney.edu.au/news-opinion/news/2026/11/26/adhd-medication-during-pregnancy-not-linked-to-increased-neurodevelopmental-risk-in-children-study-finds.html",
+      "date": "2026-12-01"
+    },
+    {
+      "headline": "Rousseau's General Will",
+      "source_url": "https://plato.stanford.edu/entries/rousseau/",
+      "date": "2026-12-01"
     }
   ]
 }
